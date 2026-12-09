@@ -1,7 +1,7 @@
 # Ragul Kumar A
 
 <p align="center">
-  **Software Developer · Backend Engineering · Cloud Computing**
+  **Software Developer** · **Backend Engineering** · **Cloud Computing**
 </p>
 
 <p align="center">
