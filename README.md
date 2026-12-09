@@ -1,33 +1,38 @@
-<h1 align="center">Ragul Kumar A</h1>
+# Ragul Kumar A
 
 <p align="center">
-  AI Engineering · Backend Development · Builder
+  **Software Developer · Backend Engineering · Cloud Computing**
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Building-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%2B%20Backend-6f42c1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Cloud-6f42c1?style=flat-square" />
   <img src="https://img.shields.io/badge/Open%20To-Collaborate-0A66C2?style=flat-square" />
 </p>
 
 ---
 
-## About
+## About Me
 
-Second-year CS student. I write code, break things, and rebuild them better.
+Hey! I'm Ragul, a software developer who loves learning how things work and turning ideas into working software.
 
-Currently focused on understanding how AI systems actually work — not just using them, but engineering them. My goal is to build an AI assistant (think J.A.R.V.I.S., not a chatbot) while developing strong backend and algorithmic foundations alongside it.
+I enjoy writing code, exploring new technologies, solving problems, and building projects that challenge me to think differently.
 
-I believe in doing the fundamentals right. That means learning DSA seriously, understanding systems from the ground up, and shipping projects that solve real problems.
+My primary interests are **Backend Development and Cloud Computing**. I'm particularly interested in designing APIs, working with databases, understanding system architecture, and learning how applications are built, deployed, and scaled.
+
+I believe becoming a good developer is a continuous process. There's always something new to learn, something better to build, and another problem worth solving.
+
+**Currently learning, experimenting, and building.**
 
 ---
 
-## What I'm Working On
+## What I'm Exploring
 
-- **Project Jarvis** — A personal AI assistant. Voice, context-awareness, modular tools. Early stage.
-- **Machine Learning** — Studying core ML algorithms and applying them to small projects.
-- **Backend Engineering** — APIs, databases, server-side architecture with Python.
-- **DSA in Java** — Building problem-solving discipline through consistent practice.
+- **Backend Engineering** — Building APIs, working with databases, and understanding server-side architecture.
+- **Cloud Computing** — Learning cloud infrastructure, virtualization, deployment, and distributed systems.
+- **DevOps & Linux** — Exploring Docker, containerization, automation, and Linux environments.
+- **Data Structures & Algorithms** — Improving problem-solving skills and strengthening programming fundamentals.
+- **AI & Automation** — Exploring how intelligent systems can solve real-world problems.
 
 ---
 
@@ -38,22 +43,24 @@ I believe in doing the fundamentals right. That means learning DSA seriously, un
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-**AI / ML**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Backend & Tools**
+**Backend Development**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Cloud, DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## Contact
+## Let's Connect
 
 <p align="center">
   <a href="mailto:aragulkumar.official@gmail.com">
@@ -77,8 +84,6 @@ I believe in doing the fundamentals right. That means learning DSA seriously, un
 </p>
 
 ---
-
-<br/>
 
 <p align="center">
   <i>"Sometimes you gotta run before you can walk."</i><br/>
